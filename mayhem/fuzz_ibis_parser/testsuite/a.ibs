@@ -1,0 +1,23 @@
+[IBIS Ver] 5.0
+[File Name] a.ibs
+[Component] TEST
+[Manufacturer] Example
+[Model] OUT1
+Model_type Output
+C_comp 1p 1p 1p
+[Voltage Range] 3.3 3.0 3.6
+[Pulldown]
+-3.3 -100m -90m -110m
+0 0 0 0
+3.3 100m 90m 110m
+[Pullup]
+-3.3 100m 90m 110m
+0 0 0 0
+3.3 -100m -90m -110m
+[Rising Waveform]
+R_fixture = 50
+V_fixture = 0
+0 0 0 0
+1n 1.65 1.5 1.8
+2n 3.3 3.0 3.6
+[End]

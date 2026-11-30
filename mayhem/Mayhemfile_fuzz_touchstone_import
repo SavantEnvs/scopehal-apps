@@ -1,0 +1,9 @@
+project: savantenvs/scopehal-apps
+target: fuzz_touchstone_import
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_touchstone_import/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/fuzz_touchstone_import
+    libfuzzer: true
+    timeout: 10

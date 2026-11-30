@@ -1,0 +1,9 @@
+project: savantenvs/scopehal-apps
+target: fuzz_ibis_parser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ibis_parser/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/fuzz_ibis_parser
+    libfuzzer: true
+    timeout: 10

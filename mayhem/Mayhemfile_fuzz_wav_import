@@ -1,0 +1,9 @@
+project: savantenvs/scopehal-apps
+target: fuzz_wav_import
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_wav_import/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/fuzz_wav_import
+    libfuzzer: true
+    timeout: 10

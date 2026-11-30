@@ -1,0 +1,9 @@
+project: savantenvs/scopehal-apps
+target: fuzz_eyemask
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_eyemask/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/fuzz_eyemask
+    libfuzzer: true
+    timeout: 10

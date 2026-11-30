@@ -1,0 +1,6 @@
+project: savantenvs/scopehal-apps
+target: fuzz_bin_import
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/fuzz_bin_import
+    libfuzzer: true
+    timeout: 10
